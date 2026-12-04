@@ -50,8 +50,8 @@
 
 | 目标平台 | Delphi 平台名 | 状态 | 说明 |
 |---|---|---|---|
-| Windows 10 / 11 32 位 | `Win32` | ✅ 主要平台 | 默认目标平台 |
-| Windows 10 / 11 64 位 | `Win64` | ✅ 主要平台 | |
+| Windows 7 - 11 32 位 | `Win32` | ✅ 主要平台 | 默认目标平台 |
+| Windows 7 - 11 64 位 | `Win64` | ✅ 主要平台 | |
 | macOS Intel | `OSX64` | ⚠️ 已适配，需自行验证 | 代码有 macOS 条件编译分支，工程含 `.icns` 图标与部署配置 |
 | macOS Apple Silicon | `OSXARM64` | ⚠️ 已适配，需自行验证 | 同上 |
 | Linux 64 位 | `Linux64` | ⚠️ 已适配，需自行验证 | 需要 FMX for Linux |
